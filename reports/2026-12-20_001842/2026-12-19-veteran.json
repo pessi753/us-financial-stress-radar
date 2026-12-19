@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "methodology_version": "1.0.0",
+  "demo": false,
+  "as_of": "2026-12-19",
+  "generated_at_utc": "2026-12-19T16:18:42.527308+00:00",
+  "mode": "veteran",
+  "provenance": {
+    "BAMLC0A4CBBB": {
+      "source": "FRED",
+      "series_id": "BAMLC0A4CBBB",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "BAMLH0A0HYM2": {
+      "source": "FRED",
+      "series_id": "BAMLH0A0HYM2",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "BAMLH0A1HYBB": {
+      "source": "FRED",
+      "series_id": "BAMLH0A1HYBB",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "BAMLH0A2HYB": {
+      "source": "FRED",
+      "series_id": "BAMLH0A2HYB",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "BAMLH0A3HYC": {
+      "source": "FRED",
+      "series_id": "BAMLH0A3HYC",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "DFII10": {
+      "source": "FRED",
+      "series_id": "DFII10",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "DPSACBW027SBOG": {
+      "source": "FRED",
+      "series_id": "DPSACBW027SBOG",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "EFFR": {
+      "source": "FRED",
+      "series_id": "EFFR",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "IORB": {
+      "source": "FRED",
+      "series_id": "IORB",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "NFCI": {
+      "source": "FRED",
+      "series_id": "NFCI",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "SOFR": {
+      "source": "FRED",
+      "series_id": "SOFR",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "STLFSI4": {
+      "source": "FRED",
+      "series_id": "STLFSI4",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "T10Y2Y": {
+      "source": "FRED",
+      "series_id": "T10Y2Y",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "T10Y3M": {
+      "source": "FRED",
+      "series_id": "T10Y3M",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "TOTBKCR": {
+      "source": "FRED",
+      "series_id": "TOTBKCR",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "VIXCLS": {
+      "source": "FRED",
+      "series_id": "VIXCLS",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "WLCFLPCL": {
+      "source": "FRED",
+      "series_id": "WLCFLPCL",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    },
+    "WRESBAL": {
+      "source": "FRED",
+      "series_id": "WRESBAL",
+      "as_of": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:18:42.527308+00:00"
+    }
+  },
+  "cleaning_rejected": {
+    "BAMLC0A4CBBB": 8,
+    "BAMLH0A0HYM2": 8,
+    "BAMLH0A1HYBB": 8,
+    "BAMLH0A2HYB": 8,
+    "BAMLH0A3HYC": 8,
+    "DFII10": 87,
+    "DPSACBW027SBOG": 0,
+    "EFFR": 79,
+    "IORB": 0,
+    "NFCI": 0,
+    "SOFR": 90,
+    "STLFSI4": 0,
+    "T10Y2Y": 87,
+    "T10Y3M": 87,
+    "TOTBKCR": 0,
+    "VIXCLS": 42,
+    "WLCFLPCL": 0,
+    "WRESBAL": 0
+  },
+  "errors": {},
+  "summary": {
+    "financial_stress_score": 76.14357645713493,
+    "stress_level": "stress",
+    "modules": {
+      "Funding": 81.49263721552879,
+      "Credit": 95.79565030146426,
+      "Banking": 42.78846153846154,
+      "Market": 81.17918902802623,
+      "Macro": 62.97151400917206
+    },
+    "coverage": 1.0,
+    "module_coverage": {
+      "Funding": 1.0,
+      "Credit": 1.0,
+      "Banking": 1.0,
+      "Market": 1.0,
+      "Macro": 1.0
+    },
+    "confirmation": "cross_market_pressure",
+    "confirmation_signals": {
+      "Funding": true,
+      "Credit": true,
+      "Banking": false,
+      "Market": false
+    },
+    "transmission_chain": {
+      "CCC": false,
+      "HY": true,
+      "BBB": true,
+      "Funding": true,
+      "Banks": false
+    },
+    "transmission_caveat": "这是不同更新频率下的共现核对，不证明风险沿箭头先后传播或存在因果关系。"
+  },
+  "indicators": [
+    {
+      "id": "sofr_effr",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 3.000000000000025,
+      "deltas": {
+        "1D": -0.9999999999999787,
+        "5D": 1.9999999999999574,
+        "20D": 1.000000000000023,
+        "60D": 6.000000000000005
+      },
+      "weekly_deltas": {},
+      "z_score": 0.3446795534213941,
+      "percentile": 76.90763052208835,
+      "score": 76.90763052208835,
+      "stress_level": "stress",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 747,
+      "age_days": 2,
+      "history_start": "2023-12-18",
+      "history_end": "2026-12-17",
+      "median_3y": 0.0,
+      "p90_3y": 7.000000000000002,
+      "stress_feature": 3.000000000000025,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 29.000000000000004,
+          "date": "2020-03-17"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 4.0000000000000036,
+          "date": "2023-03-31"
+        }
+      }
+    },
+    {
+      "id": "sofr_iorb",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 1.9999999999999574,
+      "deltas": {
+        "1D": -0.9999999999999787,
+        "5D": 1.9999999999999574,
+        "20D": 1.9999999999999574,
+        "60D": 6.99999999999994
+      },
+      "weekly_deltas": {},
+      "z_score": 0.9508306289740037,
+      "percentile": 86.07764390896921,
+      "score": 86.07764390896921,
+      "stress_level": "stress",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 747,
+      "age_days": 2,
+      "history_start": "2023-12-18",
+      "history_end": "2026-12-17",
+      "median_3y": -5.000000000000071,
+      "p90_3y": 3.000000000000025,
+      "stress_feature": 1.9999999999999574,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": -3.000000000000025,
+          "date": "2023-03-31"
+        }
+      }
+    },
+    {
+      "id": "bbb",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 1.25,
+      "deltas": {
+        "1D": -4.0000000000000036,
+        "5D": 4.0000000000000036,
+        "20D": 8.000000000000007,
+        "60D": 28.000000000000004
+      },
+      "weekly_deltas": {},
+      "z_score": 1.4655095823489621,
+      "percentile": 91.86046511627907,
+      "score": 91.86046511627907,
+      "stress_level": "severe",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 1.06,
+      "p90_3y": 1.24,
+      "stress_feature": 1.25,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "hy",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 3.71,
+      "deltas": {
+        "1D": -18.000000000000014,
+        "5D": -4.999999999999982,
+        "20D": 18.999999999999993,
+        "60D": 91.00000000000001
+      },
+      "weekly_deltas": {},
+      "z_score": 1.9992335801376397,
+      "percentile": 96.0594315245478,
+      "score": 96.0594315245478,
+      "stress_level": "severe",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 3.02,
+      "p90_3y": 3.47,
+      "stress_feature": 3.71,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "bb",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 2.22,
+      "deltas": {
+        "1D": -16.999999999999993,
+        "5D": -4.999999999999982,
+        "20D": 12.00000000000001,
+        "60D": 58.00000000000003
+      },
+      "weekly_deltas": {},
+      "z_score": 1.6527576369083563,
+      "percentile": 94.57364341085271,
+      "score": 94.57364341085271,
+      "stress_level": "severe",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 1.82,
+      "p90_3y": 2.11,
+      "stress_feature": 2.22,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "b",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 4.16,
+      "deltas": {
+        "1D": -20.999999999999996,
+        "5D": -0.9999999999999787,
+        "20D": 36.00000000000003,
+        "60D": 130.00000000000003
+      },
+      "weekly_deltas": {},
+      "z_score": 2.9310798996760883,
+      "percentile": 97.7390180878553,
+      "score": 97.7390180878553,
+      "stress_level": "severe",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 3.04,
+      "p90_3y": 3.57,
+      "stress_feature": 4.16,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "ccc",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 13.54,
+      "deltas": {
+        "1D": -16.000000000000014,
+        "5D": -27.000000000000135,
+        "20D": -7.000000000000028,
+        "60D": 242.0
+      },
+      "weekly_deltas": {},
+      "z_score": 3.025727935073522,
+      "percentile": 97.67441860465117,
+      "score": 97.67441860465117,
+      "stress_level": "severe",
+      "trend": "↓",
+      "worsening": false,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 9.09,
+      "p90_3y": 10.601,
+      "stress_feature": 13.54,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "ccc_bb",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 1131.9999999999998,
+      "deltas": {
+        "1D": 1.0,
+        "5D": -22.000000000000227,
+        "20D": -19.000000000000227,
+        "60D": 183.9999999999999
+      },
+      "weekly_deltas": {},
+      "z_score": 2.917909586297422,
+      "percentile": 96.89922480620154,
+      "score": 96.89922480620154,
+      "stress_level": "severe",
+      "trend": "↓",
+      "worsening": false,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 719.0,
+      "p90_3y": 887.3000000000004,
+      "stress_feature": 1131.9999999999998,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "hy_bbb",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 246.0,
+      "deltas": {
+        "1D": -14.0,
+        "5D": -8.999999999999972,
+        "20D": 11.0,
+        "60D": 63.00000000000003
+      },
+      "weekly_deltas": {},
+      "z_score": 2.143217963539367,
+      "percentile": 96.83462532299741,
+      "score": 96.83462532299741,
+      "stress_level": "severe",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-19",
+      "history_end": "2026-12-17",
+      "median_3y": 195.0,
+      "p90_3y": 225.70000000000002,
+      "stress_feature": 246.0,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "unavailable",
+          "value": null
+        },
+        "Banking_2023": {
+          "status": "unavailable",
+          "value": null
+        }
+      }
+    },
+    {
+      "id": "discount_window",
+      "status": "ok",
+      "observation_date": "2026-12-16",
+      "current": 8921.0,
+      "deltas": {
+        "1D": null,
+        "5D": null,
+        "20D": null,
+        "60D": null
+      },
+      "weekly_deltas": {
+        "1W": 62.0,
+        "4W": -134.0,
+        "13W": 2042.0
+      },
+      "z_score": 1.6799871846043157,
+      "percentile": 93.58974358974359,
+      "score": 93.58974358974359,
+      "stress_level": "severe",
+      "trend": "↓",
+      "worsening": false,
+      "cached": false,
+      "history_n": 156,
+      "age_days": 3,
+      "history_start": "2023-12-20",
+      "history_end": "2026-12-16",
+      "median_3y": 5134.5,
+      "p90_3y": 8116.5,
+      "stress_feature": 8921.0,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 50768.0,
+          "date": "2020-03-25"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 152853.0,
+          "date": "2023-03-15"
+        }
+      }
+    },
+    {
+      "id": "reserves",
+      "status": "ok",
+      "observation_date": "2026-12-16",
+      "current": 2995713.0,
+      "deltas": {
+        "1D": null,
+        "5D": null,
+        "20D": null,
+        "60D": null
+      },
+      "weekly_deltas": {
+        "1W": 3418.0,
+        "4W": 16057.0,
+        "13W": -18081.0
+      },
+      "z_score": -0.9447493907285952,
+      "percentile": 25.641025641025642,
+      "score": 44.23076923076923,
+      "stress_level": "normal",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 156,
+      "age_days": 3,
+      "history_start": "2023-12-20",
+      "history_end": "2026-12-16",
+      "median_3y": 3224876.0,
+      "p90_3y": 3471235.5,
+      "stress_feature": -0.5388877105276579,
+      "stress_feature_unit": "4W growth %, direction-adjusted",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 1626469.0,
+          "date": "2020-02-26"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 2998303.0,
+          "date": "2023-03-01"
+        }
+      }
+    },
+    {
+      "id": "deposits",
+      "status": "ok",
+      "observation_date": "2026-12-09",
+      "current": 19999.983,
+      "deltas": {
+        "1D": null,
+        "5D": null,
+        "20D": null,
+        "60D": null
+      },
+      "weekly_deltas": {
+        "1W": 69.92280000000028,
+        "4W": 174.2587999999996,
+        "13W": 336.8175999999985
+      },
+      "z_score": 2.217993391659125,
+      "percentile": 100.0,
+      "score": 4.487179487179487,
+      "stress_level": "normal",
+      "trend": "↓",
+      "worsening": false,
+      "cached": false,
+      "history_n": 156,
+      "age_days": 10,
+      "history_start": "2023-12-13",
+      "history_end": "2026-12-09",
+      "median_3y": 18165.896,
+      "p90_3y": 19538.26425,
+      "stress_feature": -0.8789530119661437,
+      "stress_feature_unit": "4W growth %, direction-adjusted",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 13328.8042,
+          "date": "2020-02-05"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 17209.3617,
+          "date": "2023-04-26"
+        }
+      }
+    },
+    {
+      "id": "bank_credit",
+      "status": "ok",
+      "observation_date": "2026-12-09",
+      "current": 20259.868,
+      "deltas": {
+        "1D": null,
+        "5D": null,
+        "20D": null,
+        "60D": null
+      },
+      "weekly_deltas": {
+        "1W": 48.42099999999846,
+        "4W": 104.30519999999888,
+        "13W": 342.8328999999976
+      },
+      "z_score": 1.9880798557125927,
+      "percentile": 100.0,
+      "score": 28.846153846153847,
+      "stress_level": "normal",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 156,
+      "age_days": 10,
+      "history_start": "2023-12-13",
+      "history_end": "2026-12-09",
+      "median_3y": 18424.05165,
+      "p90_3y": 19838.228900000002,
+      "stress_feature": -0.5175008062786368,
+      "stress_feature_unit": "4W growth %, direction-adjusted",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 13904.8121,
+          "date": "2020-02-12"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 17308.7442,
+          "date": "2023-05-31"
+        }
+      }
+    },
+    {
+      "id": "vix",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 20.38,
+      "deltas": {
+        "1D": -3.3900000000000006,
+        "5D": -5.850000000000001,
+        "20D": -8.060000000000002,
+        "60D": 4.709999999999999
+      },
+      "weekly_deltas": {},
+      "z_score": 0.600598497555065,
+      "percentile": 81.5891472868217,
+      "score": 81.5891472868217,
+      "stress_level": "stress",
+      "trend": "↓",
+      "worsening": false,
+      "cached": false,
+      "history_n": 774,
+      "age_days": 2,
+      "history_start": "2023-12-18",
+      "history_end": "2026-12-17",
+      "median_3y": 16.6,
+      "p90_3y": 23.418000000000003,
+      "stress_feature": 20.38,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 82.69,
+          "date": "2020-03-16"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 26.52,
+          "date": "2023-03-13"
+        }
+      }
+    },
+    {
+      "id": "nfci",
+      "status": "ok",
+      "observation_date": "2026-12-11",
+      "current": -0.433,
+      "deltas": {
+        "1D": null,
+        "5D": null,
+        "20D": null,
+        "60D": null
+      },
+      "weekly_deltas": {
+        "1W": -0.0040000000000000036,
+        "4W": 0.0,
+        "13W": 0.09800000000000003
+      },
+      "z_score": 0.6122676355658732,
+      "percentile": 67.3076923076923,
+      "score": 67.3076923076923,
+      "stress_level": "watch",
+      "trend": "→",
+      "worsening": false,
+      "cached": false,
+      "history_n": 156,
+      "age_days": 8,
+      "history_start": "2023-12-15",
+      "history_end": "2026-12-11",
+      "median_3y": -0.4775,
+      "p90_3y": -0.387,
+      "stress_feature": -0.433,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 0.304,
+          "date": "2020-04-03"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": -0.151,
+          "date": "2023-03-31"
+        }
+      }
+    },
+    {
+      "id": "stlfsi",
+      "status": "ok",
+      "observation_date": "2026-12-11",
+      "current": -0.2243,
+      "deltas": {
+        "1D": null,
+        "5D": null,
+        "20D": null,
+        "60D": null
+      },
+      "weekly_deltas": {
+        "1W": 0.2272,
+        "4W": 0.6415,
+        "13W": 0.6238999999999999
+      },
+      "z_score": 1.6388814817020856,
+      "percentile": 94.23076923076923,
+      "score": 94.23076923076923,
+      "stress_level": "severe",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 156,
+      "age_days": 8,
+      "history_start": "2023-12-15",
+      "history_end": "2026-12-11",
+      "median_3y": -0.63655,
+      "p90_3y": -0.31484999999999996,
+      "stress_feature": -0.2243,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 5.6425,
+          "date": "2020-03-20"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 1.1378,
+          "date": "2023-03-17"
+        }
+      }
+    },
+    {
+      "id": "curve_2s10s",
+      "status": "ok",
+      "observation_date": "2026-12-18",
+      "current": 0.17,
+      "deltas": {
+        "1D": -0.9999999999999981,
+        "5D": 3.0,
+        "20D": -11.000000000000002,
+        "60D": -7.999999999999999
+      },
+      "weekly_deltas": {},
+      "z_score": -0.21207330713006134,
+      "percentile": 32.97730307076102,
+      "score": 67.02269692923899,
+      "stress_level": "watch",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 749,
+      "age_days": 1,
+      "history_start": "2023-12-18",
+      "history_end": "2026-12-18",
+      "median_3y": 0.35,
+      "p90_3y": 0.58,
+      "stress_feature": -0.17,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 0.12,
+          "date": "2020-02-21"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": -1.07,
+          "date": "2023-03-08"
+        }
+      }
+    },
+    {
+      "id": "curve_3m10y",
+      "status": "ok",
+      "observation_date": "2026-12-18",
+      "current": 0.56,
+      "deltas": {
+        "1D": -2.9999999999999916,
+        "5D": 5.000000000000004,
+        "20D": -13.99999999999999,
+        "60D": -24.0
+      },
+      "weekly_deltas": {},
+      "z_score": 0.8601306991153119,
+      "percentile": 75.10013351134846,
+      "score": 24.899866488651536,
+      "stress_level": "normal",
+      "trend": "↑",
+      "worsening": true,
+      "cached": false,
+      "history_n": 749,
+      "age_days": 1,
+      "history_start": "2023-12-18",
+      "history_end": "2026-12-18",
+      "median_3y": 0.05,
+      "p90_3y": 0.77,
+      "stress_feature": -0.56,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": -0.2,
+          "date": "2020-02-25"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": -1.89,
+          "date": "2023-05-04"
+        }
+      }
+    },
+    {
+      "id": "real10y",
+      "status": "ok",
+      "observation_date": "2026-12-17",
+      "current": 2.86,
+      "deltas": {
+        "1D": 4.999999999999982,
+        "5D": 6.000000000000005,
+        "20D": -2.0000000000000018,
+        "60D": 23.99999999999998
+      },
+      "weekly_deltas": {},
+      "z_score": 2.7383656519004624,
+      "percentile": 96.99197860962566,
+      "score": 96.99197860962566,
+      "stress_level": "severe",
+      "trend": "↓",
+      "worsening": false,
+      "cached": false,
+      "history_n": 748,
+      "age_days": 2,
+      "history_start": "2023-12-18",
+      "history_end": "2026-12-17",
+      "median_3y": 1.98,
+      "p90_3y": 2.43,
+      "stress_feature": 2.86,
+      "stress_feature_unit": "direction-adjusted level",
+      "history_sufficient": true,
+      "historical": {
+        "COVID_2020": {
+          "status": "available",
+          "value": 0.62,
+          "date": "2020-03-19"
+        },
+        "Banking_2023": {
+          "status": "available",
+          "value": 1.66,
+          "date": "2023-03-08"
+        }
+      }
+    }
+  ]
+}
